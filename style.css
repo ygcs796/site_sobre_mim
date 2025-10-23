@@ -1,0 +1,8 @@
+body {
+    background-color: bisque;
+}
+
+#minha-foto {
+    height: 24em;
+    border-radius: 100%;
+}
