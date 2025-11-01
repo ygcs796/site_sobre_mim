@@ -1,8 +1,107 @@
 body {
-    background-color: bisque;
+    background-image: linear-gradient(45deg, #11386C, #491266);
+    padding: 30px;
+}
+
+
+#header {
+    text-align: center;
 }
 
 #minha-foto {
-    height: 24em;
+
+    height: 25em;
     border-radius: 100%;
+    
+
+}
+
+h1 {
+    font-size: 3em;
+    color: white;
+    font-family: sans-serif;
+
+}
+
+h3 {
+    font-size: 30px;
+    color: white;
+    font-family: sans-serif;
+
+}
+
+p {
+    font-size: 20px;
+    color: white;
+    font-family: Arial;
+}
+
+#personal-sections {
+
+    padding-left: 30em;
+    padding-right: 30em;
+
+}
+
+#personal-sections img {
+    margin-right: 20px;
+}
+
+#personal-sections {
+    text-align: justify;
+}
+
+
+#personal-sections #img-estagio {
+
+    width: 35em;
+    height: auto;
+
+}
+
+#personal-sections #img-malungo {
+    width: 500px;
+    height: auto;
+
+}
+
+#personal-sections #logo-podcin {
+    width: 20em;
+    border-radius: 50%;
+
+}
+
+#professional-exp {
+    display: flex;
+    
+}
+
+#professional-exp p{
+    padding-top: 4em;
+    text-align: justify;
+    display: flex;
+    flex-direction: column;
+}
+
+#academic-exp {
+
+    display: flex;
+
+}
+
+#academic-exp p{
+
+    padding-top: 4em;
+
+}
+
+#extension-exp {
+
+    display: flex;
+}
+
+#extension-exp p{
+    
+    padding: 5em;
+
 }
